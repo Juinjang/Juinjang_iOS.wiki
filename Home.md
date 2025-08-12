@@ -1,1 +1,10 @@
-Welcome to the Juinjang_iOS wiki!
+# 프로젝트 소개
+
+# 주요 기능
+
+# 개발 환경
+
+# 프로젝트 구성
+
+# 프로젝트 구조 설계
+

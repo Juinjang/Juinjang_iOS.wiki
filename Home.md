@@ -7,7 +7,7 @@
 
 
 
-<br>
+
 <br>
 
 
@@ -21,22 +21,24 @@
 |<img src="https://github.com/user-attachments/assets/6b2c446a-15b8-4056-b2b5-ce0c71f4252f" width="175" >|<img src="https://github.com/user-attachments/assets/cb573496-802e-4ef1-8758-075aaa8b1be4" width="175" >|<img src="https://github.com/user-attachments/assets/f0901223-f60a-40ed-ab94-32b9fc7b187c" width="175" >|
 
 
-<br>
+
 <br>
 
 
 ## 개발 환경
+- Swift 
+- iOS 16.0 +
+- Xcode 16.0.0
 
 
 
-<br>
 <br>
 
 ## 사용 기술 및 라이브러리
 
 
 
-<br>
+
 <br>
 
 
@@ -44,7 +46,7 @@
 
 
 
-<br>
+
 <br>
 
 

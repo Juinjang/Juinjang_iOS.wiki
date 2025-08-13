@@ -6,8 +6,6 @@
 >  집을 직접 보러 가서 사진 찍고, 상태 체크하고, 비교·기록하는 활동
 
 
-
-
 <br>
 
 
@@ -31,7 +29,6 @@
 - Xcode 16.0.0
 
 
-
 <br>
 
 ## 사용 기술 및 라이브러리
@@ -46,22 +43,56 @@
 
 
 ## 프로젝트 구성
-
-- ㅊ
+- 
+- 
 
 
 <br>
 
 
 ## 프로젝트 구조 설계
-- Application : Appdelegate, SceneDelegate 속한 그룹
-- Common : 공통으로 쓰이는 Enum, Extensions, Protocol 그룹
-- Components : 
-- Manager : 
-- Model : 
-- Network :
-- Repository : 
-- Storage : 
-- UserInterface : 
-  - View : 
-  - Reactor :  
+- Application : AppDelegate, SceneDelegate 등 앱 생명주기 관리
+- Common : 공통으로 사용하는 Enum, Extensions, Protocol
+- Components : 재사용 가능한 View 컴포넌트 모음
+- Manager : 인앱결제, 녹음·재생, Firebase 연동 등 주요 서비스 로직 관리
+- Model : Request/Response 구조체 (Decodable, Encodable)
+- Network : 네트워크 관련 모음
+- Repository : 레포지토리 패턴 기반 데이터 접근 계층
+- Storage : 로컬 데이터 저장소 (UserDefaultsManager)
+- UserInterface : UI Scene모음
+  - View : ViewController, 메인 뷰, 서브뷰 관리
+  - Reactor : ReactorKit에서 사용하는 Reactor 클래스
+
+```
+Project
+
+├── 📂 juinjang
+│   └── 📂 Project
+│       ├── 📂 Application
+│       │   └── AppDelegate, SceneDelegate 등 앱 생명주기 관리
+│       ├── 📂 Common
+│       │   └── 공통으로 사용하는 Enum, Extensions, Protocol
+│       ├── 📂 Components
+│       │   └── 재사용 가능한 View 컴포넌트 모음
+│       ├── 📂 Manager
+│       │   └── 인앱결제, 녹음·재생, Firebase 연동 등 주요 서비스 로직 관리
+│       ├── 📂 Model
+│       │   └── Request/Response 구조체 (Decodable, Encodable)
+│       ├── 📂 Network
+│       │   └── 네트워크 관련 클래스 (BaseURL, APIManager, NetworkMonitor, TargetType 등)
+│       ├── 📂 Repository
+│       │   └── 레포지토리 패턴 기반 데이터 접근 계층
+│       ├── 📂 Storage
+│       │   └── 로컬 데이터 저장소 (UserDefaultsManager 등)
+│       └── 📂 UserInterface
+│           ├── 📂 View
+│           │   └── ViewController, 메인 뷰, 서브뷰 관리
+│           └── 📂 Reactor
+│               └── ReactorKit에서 사용하는 Reactor 클래스
+└── 📂 Core
+    └── 📂 Project
+        └── 📂 Common
+            └── 📂 AnalyticsManager
+                ├── AnalyticsEvent
+                └── AnalyticsManager
+```

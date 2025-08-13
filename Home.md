@@ -54,4 +54,14 @@
 
 
 ## 프로젝트 구조 설계
-
+- Application : Appdelegate, SceneDelegate 속한 그룹
+- Common : 공통으로 쓰이는 Enum, Extensions, Protocol 그룹
+- Components : 
+- Manager : 
+- Model : 
+- Network :
+- Repository : 
+- Storage : 
+- UserInterface : 
+  - View : 
+  - Reactor :  

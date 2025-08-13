@@ -64,31 +64,20 @@
   - Reactor : ReactorKit에서 사용하는 Reactor 클래스
 
 ```
-Project
-
+📂 Project
 ├── 📂 juinjang
 │   └── 📂 Project
-│       ├── 📂 Application
-│       │   └── AppDelegate, SceneDelegate 등 앱 생명주기 관리
-│       ├── 📂 Common
-│       │   └── 공통으로 사용하는 Enum, Extensions, Protocol
-│       ├── 📂 Components
-│       │   └── 재사용 가능한 View 컴포넌트 모음
-│       ├── 📂 Manager
-│       │   └── 인앱결제, 녹음·재생, Firebase 연동 등 주요 서비스 로직 관리
-│       ├── 📂 Model
-│       │   └── Request/Response 구조체 (Decodable, Encodable)
-│       ├── 📂 Network
-│       │   └── 네트워크 관련 클래스 (BaseURL, APIManager, NetworkMonitor, TargetType 등)
-│       ├── 📂 Repository
-│       │   └── 레포지토리 패턴 기반 데이터 접근 계층
-│       ├── 📂 Storage
-│       │   └── 로컬 데이터 저장소 (UserDefaultsManager 등)
+│       ├── 📂 Application : AppDelegate, SceneDelegate 등 앱 생명주기 관리
+│       ├── 📂 Common : 공통으로 사용하는 Enum, Extensions, Protocol
+│       ├── 📂 Components : 재사용 가능한 View 컴포넌트 모음
+│       ├── 📂 Manager : 인앱결제, 녹음·재생, Firebase 연동 등 주요 서비스 로직 관리
+│       ├── 📂 Model : Request/Response 구조체 (Decodable, Encodable)
+│       ├── 📂 Network : 네트워크 관련 클래스 (BaseURL, APIManager, NetworkMonitor, TargetType 등)
+│       ├── 📂 Repository : 레포지토리 패턴 기반 데이터 접근 계층
+│       ├── 📂 Storage : 로컬 데이터 저장소 (UserDefaultsManager 등)
 │       └── 📂 UserInterface
-│           ├── 📂 View
-│           │   └── ViewController, 메인 뷰, 서브뷰 관리
-│           └── 📂 Reactor
-│               └── ReactorKit에서 사용하는 Reactor 클래스
+│           ├── 📂 View : ViewController, 메인 뷰, 서브뷰 관리
+│           └── 📂 Reactor : ReactorKit에서 사용하는 Reactor 클래스
 └── 📂 Core
     └── 📂 Project
         └── 📂 Common

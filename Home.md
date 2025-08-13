@@ -35,8 +35,11 @@
 <br>
 
 ## 사용 기술 및 라이브러리
-
-
+- `UIKit` `SnapKit` `Then`
+- `ReactorKit` `RxSwift`
+- `Alamofire` `Firebase`
+- `Realm`
+- `Tuist`
 
 
 <br>

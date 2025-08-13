@@ -26,7 +26,7 @@
 
 
 ## 개발 환경
-- Swift 
+- Swift 5.0
 - iOS 16.0 +
 - Xcode 16.0.0
 
